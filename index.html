@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV. SALMAN DESIGN - Jasa Desain Indonesia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- SweetAlert2 Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #0d121d; color: #f8fafc; overflow-x: hidden; }
+        .gradient-text { background: linear-gradient(90deg, #22d3ee, #2196F3); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .card-dark { background-color: #1a2230; border: 1px solid #2d3748; }
+        .marquee-container { display: flex; overflow: hidden; mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent); }
+        .marquee-content { display: flex; gap: 1rem; animation: marquee 25s linear infinite; padding: 1rem 0; }
+        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .testimonial-card { min-width: 280px; background-color: #1a2230; border: 1px solid #2d3748; padding: 1.25rem; border-radius: 1rem; }
+        .dashboard-marquee-container { display: flex; overflow: hidden; white-space: nowrap; width: 100%; }
+        .dashboard-marquee-text { display: inline-block; padding-left: 100%; animation: dashboardMarquee 20s linear infinite; }
+        @keyframes dashboardMarquee { 0% { transform: translate3d(0, 0, 0); } 100% { transform: translate3d(-100%, 0, 0); } }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .hidden { display: none; }
+        .form-input { width: 100%; background: #2d3748; border: 1px solid #3d4a60; border-radius: 0.75rem; padding: 0.85rem; color: white; margin-top: 0.25rem; }
+        .btn-cyan { background-color: #22d3ee; color: #0d121d; font-weight: bold; width: 100%; padding: 0.85rem; border-radius: 0.75rem; transition: all 0.3s; }
+        .btn-cyan:hover { background-color: #06b6d4; transform: translateY(-2px); }
+        .hero-circle { width: 100px; height: 100px; background-color: #22d3ee; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; box-shadow: 0 0 30px rgba(34, 211, 238, 0.3); }
+        .hero-circle i { font-size: 50px; color: #0d121d; }
+        .swal2-title { font-size: 1.25rem !important; font-weight: 700 !important; }
+        .swal2-popup { font-size: 0.85rem !important; border-radius: 1.25rem !important; }
+        @keyframes hourglass-flip { 0%, 75% { transform: rotate(0deg); } 85%, 100% { transform: rotate(180deg); } }
+        .animate-hourglass { display: inline-block; animation: hourglass-flip 2.5s infinite ease-in-out; }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <nav id="landing-nav" class="flex items-center justify-between px-6 py-4 bg-[#0d121d] border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto w-full flex items-center justify-between">
+            <div class="text-lg md:text-xl font-bold gradient-text cursor-pointer" onclick="showPage('landing')">CV. SALMAN DESIGN</div>
+        </div>
+    </nav>
+
+    <!-- PAGE: LANDING -->
+    <div id="page-landing">
+        <header class="pt-16 pb-20 px-4 md:py-28 text-center max-w-7xl mx-auto">
+            <div class="hero-circle transform hover:scale-105 transition-transform duration-300">
+                <i class="fa-solid fa-face-smile"></i>
+            </div>
+            <p class="text-slate-400 text-xs md:text-sm mb-3 tracking-widest uppercase font-semibold">CV. SALMAN DESIGN</p>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight w-full max-w-4xl mx-auto px-2">
+                Jasa Design <span class="text-cyan-400">Profesional</span> dan <span class="text-blue-400">Kreatif</span> di Indonesia.
+            </h1>
+            <p class="text-slate-500 text-xs sm:text-sm md:text-base max-w-2xl mx-auto mb-10 leading-relaxed px-4">
+                CV. SALMAN DESIGN hadir sebagai solusi jasa design Indonesia yang menyediakan layanan kreatif, profesional, cepat, dan berkualitas untuk kebutuhan bisnis maupun personal Anda.
+            </p>
+            <div class="flex flex-row justify-center gap-4 max-w-xs sm:max-w-sm mx-auto px-2">
+                <button onclick="showPage('login')" class="flex-1 bg-cyan-400 text-slate-900 font-extrabold py-3.5 rounded-full flex items-center justify-center gap-2 text-sm shadow-lg shadow-cyan-500/20 transition-all hover:bg-cyan-300 hover:scale-[1.03]">
+                    <i class="fa-solid fa-right-to-bracket"></i> Masuk
+                </button>
+                <button onclick="showPage('register')" class="flex-1 bg-slate-700 text-white font-extrabold py-3.5 rounded-full flex items-center justify-center gap-2 text-sm transition-all hover:bg-slate-600 hover:scale-[1.03]">
+                    <i class="fa-solid fa-user-plus"></i> Daftar
+                </button>
+            </div>
+        </header>
+
+        <section class="px-6 max-w-7xl mx-auto mb-20">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-md md:max-w-none mx-auto">
+                <div class="card-dark rounded-2xl p-8 text-center shadow-lg transition-transform duration-300 hover:-translate-y-1">
+                    <div class="text-3xl font-extrabold text-cyan-400 mb-1 counter" data-target="25000">0</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 font-bold uppercase tracking-widest">Client Puas</div>
+                </div>
+                <div class="card-dark rounded-2xl p-8 text-center shadow-lg transition-transform duration-300 hover:-translate-y-1">
+                    <div class="text-3xl font-extrabold text-cyan-400 mb-1 counter" data-target="50000">0</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 font-bold uppercase tracking-widest">Project Selesai</div>
+                </div>
+                <div class="card-dark rounded-2xl p-8 text-center shadow-lg transition-transform duration-300 hover:-translate-y-1">
+                    <div class="text-3xl font-extrabold text-cyan-400 mb-1 counter" data-target="2500">0</div>
+                    <div class="text-[10px] md:text-xs text-slate-500 font-bold uppercase tracking-widest">Layanan Tersedia</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10 px-6 max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl font-bold mb-2">Fitur CV. SALMAN DESIGN</h2>
+                <p class="text-slate-500 text-xs sm:text-sm">Fitur modern yang akan membuat Anda lebih mudah.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-md md:max-w-none mx-auto">
+                <div class="card-dark p-8 md:p-10 rounded-2xl text-center shadow-lg hover:shadow-cyan-500/5 transition-all">
+                    <h3 class="font-extrabold text-lg mb-3">Design Profesional</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Dikerjakan dengan team profesional and hasil dijamin bagus sesuai kebutuhan client.</p>
+                </div>
+                <div class="card-dark p-8 md:p-10 rounded-2xl text-center shadow-lg hover:shadow-cyan-500/5 transition-all">
+                    <h3 class="font-extrabold text-lg mb-3">Fast Response</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Kami siap membantu Anda jika Anda mengalami kesulitan atau tidak mengerti terkait layanan yang kami sediakan.</p>
+                </div>
+                <div class="card-dark p-8 md:p-10 rounded-2xl text-center shadow-lg hover:shadow-cyan-500/5 transition-all">
+                    <h3 class="font-extrabold text-lg mb-3">Hasil Berkualitas</h3>
+                    <p class="text-slate-400 text-xs leading-relaxed">Cocok untuk promosi bisnis, sekolah, UMKM, gaming, dan lain-lain.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#22d3ee] py-16 px-6 mt-16">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl font-bold text-white mb-2">Cara Order di CV. SALMAN DESIGN</h2>
+                    <p class="text-white/80 text-xs sm:text-sm italic font-medium">4 Langkah mudah untuk memulai bisnis anda.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-md md:max-w-none mx-auto">
+                    <div class="bg-white/20 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-white shadow-md">
+                        <h3 class="font-bold mb-1">1. Hubungi Admin</h3>
+                        <p class="text-xs opacity-90">Konsultasikan kebutuhan design Anda dengan admin kami</p>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-white shadow-md">
+                        <h3 class="font-bold mb-1">2. Kirim Detail Design</h3>
+                        <p class="text-xs opacity-90">Kirim ukuran, konsep, warna, and referensi design.</p>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-white shadow-md">
+                        <h3 class="font-bold mb-1">3. Proses Design</h3>
+                        <p class="text-xs opacity-90">Team kami mulai mengerjakan design sesuai request Anda.</p>
+                    </div>
+                    <div class="bg-white/20 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-white shadow-md">
+                        <h3 class="font-bold mb-1">4. File Dikirim</h3>
+                        <p class="text-xs opacity-90">Hasil design dikirim dalam kualitas HD siap upload atau cetak.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6 max-w-7xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl font-bold mb-4 leading-tight">
+                    Client kami <span class="text-cyan-400">Menyukai</span> CV. SALMAN DESIGN, Sekarang Giliran Anda 😍
+                </h2>
+                <p class="text-slate-500 text-xs sm:text-sm leading-relaxed max-w-xs sm:max-w-md mx-auto">
+                    Kami bangga dengan pengembangan Layanan kami, yang secara konsisten diberi ulasan positif.
+                </p>
+            </div>
+            <div class="marquee-container">
+                <div id="marquee-box" class="marquee-content"></div>
+            </div>
+        </section>
+
+        <footer class="py-16 px-6 text-center bg-[#0d121d] border-t border-slate-800">
+            <div class="text-slate-500 text-xs sm:text-sm font-medium">
+                All rights reserved © 2020 <span class="gradient-text font-bold">CV. SALMAN DESIGN</span>
+            </div>
+        </footer>
+    </div>
+
+    <!-- PAGE: LOGIN -->
+    <div id="page-login" class="hidden min-h-screen flex items-center justify-center p-6 bg-[#F8FAFC]">
+        <div class="w-full max-w-md bg-white border border-slate-200 p-8 sm:p-10 rounded-3xl shadow-xl">
+            <div class="mb-6 text-center">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-800 mb-2">Sign In</h2>
+                <p class="text-slate-400 text-xs font-semibold">Silakan masuk ke dalam sistem</p>
+            </div>
+            <form onsubmit="handleLogin(event)" class="space-y-4">
+                <div class="space-y-1">
+                    <label class="text-slate-500 text-[11px] font-bold uppercase ml-1">Username atau Email</label>
+                    <input type="text" id="login-user" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all" placeholder="Username atau Alamat Email" required>
+                </div>
+                <div class="relative space-y-1">
+                    <label class="text-slate-500 text-[11px] font-bold uppercase ml-1">Password</label>
+                    <div class="relative">
+                        <input type="password" id="login-pass" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all pr-12" placeholder="Password" required>
+                        <button type="button" onclick="togglePasswordVisibility('login-pass', this)" class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none">
+                            <i class="fa-solid fa-eye-slash text-base"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5 pt-1">
+                    <input type="checkbox" id="remember-me" class="w-4 h-4 rounded border-slate-300 accent-[#2196F3] cursor-pointer">
+                    <label for="remember-me" class="text-slate-500 text-xs sm:text-sm font-medium cursor-pointer select-none">Ingat saya</label>
+                </div>
+                <button type="submit" class="w-full bg-[#2196F3] hover:bg-blue-600 text-white font-extrabold py-3.5 rounded-xl transition-all shadow-md shadow-blue-500/20 text-sm uppercase tracking-wide">MASUK</button>
+            </form>
+            <p id="register-redirect-text" class="text-center text-xs sm:text-sm text-slate-500 mt-6 font-medium">
+                Belum punya akun? <button onclick="showPage('register')" class="text-[#2196F3] hover:underline font-semibold ml-1">Daftar Sekarang</button>
+            </p>
+        </div>
+    </div>
+
+    <!-- PAGE: REGISTER -->
+    <div id="page-register" class="hidden min-h-screen py-10 px-6 flex items-center justify-center bg-[#F8FAFC]">
+        <div class="w-full max-w-md bg-white border border-slate-200 p-8 sm:p-10 rounded-3xl shadow-xl">
+            <div class="mb-8">
+                <h2 class="text-2xl sm:text-3xl font-bold text-[#475569]">Register</h2>
+            </div>
+            <form onsubmit="handleRegister(event)" class="space-y-6">
+                <div class="space-y-1">
+                    <input type="text" id="reg-name" class="w-full px-4 py-3.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all" placeholder="Nama Lengkap" required>
+                </div>
+                <div class="space-y-1.5">
+                    <input type="email" id="reg-email" class="w-full px-4 py-3.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all" placeholder="Email" required>
+                </div>
+                <div class="space-y-1.5">
+                    <input type="text" id="reg-wa" class="w-full px-4 py-3.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all" placeholder="Nomor WhatsApp (Contoh: 081234567)" required>
+                </div>
+                <div class="space-y-1.5 relative">
+                    <input type="password" id="reg-pass" class="w-full px-4 py-3.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all pr-12" placeholder="Password" required>
+                    <button type="button" onclick="togglePasswordVisibility('reg-pass', this)" class="absolute right-4 top-[24px] -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none">
+                        <i class="fa-solid fa-eye-slash text-base"></i>
+                    </button>
+                    <p class="text-[11px] text-slate-400 font-medium px-1 leading-normal">Gunakan 8 karakter atau lebih</p>
+                </div>
+                <div class="space-y-1.5 relative">
+                    <input type="password" id="reg-confirm-pass" class="w-full px-4 py-3.5 bg-white border border-slate-300 rounded-xl text-slate-800 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#2196F3] focus:border-transparent transition-all pr-12" placeholder="Konfirmasi Password" required>
+                    <button type="button" onclick="togglePasswordVisibility('reg-confirm-pass', this)" class="absolute right-4 top-[24px] -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none">
+                        <i class="fa-solid fa-eye-slash text-base"></i>
+                    </button>
+                </div>
+                <button type="submit" class="w-full bg-[#2196F3] hover:bg-blue-600 text-white font-extrabold py-3.5 rounded-xl transition-all shadow-md shadow-blue-500/20 text-sm uppercase tracking-wide">Register Akun</button>
+            </form>
+            <p class="text-center text-xs sm:text-sm text-slate-500 mt-8 font-medium">
+                Anda sudah punya akun? <button onclick="showPage('login')" class="text-[#2196F3] hover:underline font-semibold ml-1">Log in</button>
+            </p>
+        </div>
+    </div>
+
+    <!-- PAGE: DASHBOARD HOME USER -->
+        <div id="page-home" class="hidden min-h-screen bg-slate-100 text-slate-800 flex flex-col md:flex-row relative">
+        <aside id="sidebar" class="fixed inset-y-0 left-0 w-64 bg-white shadow-2xl z-40 transform -translate-x-full transition-transform duration-300 md:translate-x-0 md:static md:h-screen flex flex-col justify-between">
+            <div class="p-6 relative">
+                <button onclick="toggleSidebar('sidebar')" class="md:hidden absolute top-5 right-5 text-slate-400 hover:text-slate-800 focus:outline-none transition-colors">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+                <div class="flex items-center gap-3 mb-8">
+                    <img src="https://files.catbox.moe/d964gp.jpeg" class="w-8 h-8 rounded-lg object-cover" alt="Logo">
+                    <span class="font-extrabold text-slate-800 text-sm tracking-wide">CV. SALMAN DESIGN</span>
+                </div>
+                <nav class="space-y-2">
+                    <button onclick="switchTab('tab-affiliate')" class="tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold bg-[#2196F3] text-white transition-all shadow-md shadow-blue-500/20" id="btn-tab-affiliate">
+                        <i class="fa-solid fa-house text-sm"></i> Dashboard
+                    </button>
+                    <button onclick="switchTab('tab-products')" class="tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-50 hover:text-slate-800 transition-all" id="btn-tab-products">
+                        <i class="fa-solid fa-box text-sm"></i> Produk
+                    </button>
+                    <button onclick="switchTab('tab-orders')" class="tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-50 hover:text-slate-800 transition-all" id="btn-tab-orders">
+                        <i class="fa-solid fa-cart-shopping text-sm"></i> Order
+                    </button>
+                    <button onclick="switchTab('tab-affiliate-detail')" class="tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-50 hover:text-slate-800 transition-all" id="btn-tab-affiliate-detail">
+                        <i class="fa-solid fa-users-viewfinder text-sm"></i> Bagikan Link
+                    </button>
+                </nav>
+            </div>
+            <div class="p-6 border-t border-slate-100">
+                <button onclick="logout()" class="w-full flex items-center gap-4 px-4 py-3 text-red-500 rounded-xl hover:bg-red-50 text-xs font-semibold transition-all">
+                    <i class="fa-solid fa-right-from-bracket"></i> Keluar Akun
+                </button>
+            </div>
+        </aside>
+
+        <main class="flex-1 flex flex-col h-screen overflow-y-auto relative">
+            <header class="bg-white border-b border-slate-150 px-6 py-4 flex items-center justify-between sticky top-0 z-30 shadow-sm">
+                <div class="flex items-center gap-4">
+                    <button onclick="toggleSidebar('sidebar')" class="md:hidden text-slate-600 hover:text-slate-800 focus:outline-none">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                    <span class="text-xs font-medium text-slate-500">Selamat datang, <strong class="text-slate-800" id="dashboard-user">User</strong>!</span>
+                </div>
+                <div class="flex items-center gap-3 relative">
+                    <div onclick="toggleProfileDropdown(event)" class="relative w-8 h-8 cursor-pointer select-none shrink-0 aspect-square">
+                        <img src="https://files.catbox.moe/8vd5tj.png" class="w-full h-full rounded-full object-cover aspect-square" alt="Avatar">
+                        <span class="absolute bottom-0 right-0 flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 ring-1 ring-white"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500 ring-1 ring-white"></span>
+                        </span>
+                    </div>
+                    <div id="profile-dropdown-user" class="hidden absolute right-0 top-11 w-64 bg-white rounded-2xl shadow-xl border border-slate-100 z-50 p-4 transition-all">
+                        <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+                            <div class="relative w-10 h-10 shrink-0 aspect-square">
+                                <img src="https://files.catbox.moe/8vd5tj.png" class="w-full h-full rounded-full object-cover aspect-square" alt="Avatar">
+                                <span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-green-500 ring-1 ring-white"></span>
+                            </div>
+                            <div class="overflow-hidden">
+                                <h4 id="dropdown-full-name" class="text-xs font-bold text-slate-800 truncate">User</h4>
+                                <p id="dropdown-email" class="text-[10px] text-slate-400 truncate">user@email.com</p>
+                            </div>
+                        </div>
+                        <div class="pt-3 space-y-1">
+                            <button onclick="openMyProfileModal()" class="w-full flex items-center gap-3 px-3 py-2 text-slate-600 hover:bg-slate-50 rounded-xl text-xs font-semibold transition-all">
+                                <i class="fa-regular fa-user text-slate-400 text-sm"></i> Profil Saya
+                            </button>
+                            <button onclick="logout()" class="w-full flex items-center gap-3 px-3 py-2 text-red-500 hover:bg-red-50 rounded-xl text-xs font-semibold transition-all">
+                                <i class="fa-solid fa-arrow-right-from-bracket text-red-400 text-sm"></i> Log Out
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="p-6 space-y-6 flex-1">
+                <div id="tab-affiliate" class="tab-panel space-y-6">
+                    <div class="bg-white rounded-3xl p-6 md:p-8 border border-slate-200 flex flex-col md:flex-row justify-between items-center relative overflow-hidden">
+                        <div class="space-y-4 text-center md:text-left z-10 max-w-md">
+                            <span class="text-sm font-semibold text-slate-700 block">Selamat Datang di Dashboard Kami! 👋</span>
+                            <h3 class="text-slate-400 text-xs font-semibold">Solusi jasa design profesional untuk kebutuhan bisnis, branding, sosial media, dan digital Anda.</h3>
+                            <button onclick="switchTab('tab-products')" class="bg-[#2196F3] hover:bg-blue-600 text-white text-xs font-semibold px-6 py-2.5 rounded-xl transition-all shadow-md shadow-blue-500/10">Order Sekarang</button>
+                        </div>
+                        <div class="mt-6 md:mt-0 z-10 flex justify-center items-center">
+                            <img src="https://files.catbox.moe/l310rw.png" class="w-44 h-44 md:w-52 md:h-52 object-contain rounded-full" alt="Karakter">
+                        </div>
+                    </div>
+                    <div class="bg-white px-5 py-3 rounded-2xl border border-slate-200 flex items-center gap-4 overflow-hidden shadow-sm">
+                        <div class="bg-blue-50 text-[#2196F3] w-10 h-10 rounded-full flex items-center justify-center shrink-0 animate-pulse">
+                            <i class="fa-solid fa-bullhorn text-sm"></i>
+                        </div>
+                        <div class="flex-1 dashboard-marquee-container">
+                            <div class="text-xs font-bold text-slate-600 dashboard-marquee-text" id="user-dashboard-announcement">
+                                Selamat Datang di Website Resmi CV. SALMAN DESIGN — Pusat Jasa Design Indonesia Profesional, Kreatif, dan Terpercaya.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-3xl p-6 border border-slate-200">
+                        <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-6">STATISTIK CV. SALMAN DESIGN</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-slate-50 transition-all">
+                                <div><h5 class="text-sm font-extrabold text-slate-800">53.291+</h5><span class="text-[10px] font-semibold text-slate-400">Total Pesanan</span></div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-slate-50 transition-all">
+                                <div><h5 class="text-sm font-extrabold text-slate-800">25.000+</h5><span class="text-[10px] font-semibold text-slate-400">Client Puas</span></div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-2xl hover:bg-slate-50 transition-all">
+                                <div><h5 class="text-sm font-extrabold text-slate-800">126+</h5><span class="text-[10px] font-semibold text-slate-400">Pesanan Diproses</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200"><div class="space-y-1"><p class="text-xs font-bold text-slate-400">Pesanan Pending</p><h3 class="text-lg font-bold text-slate-800">0</h3></div></div>
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200"><div class="space-y-1"><p class="text-xs font-bold text-slate-400">Project Selesai</p><h3 class="text-lg font-bold text-slate-800">50.000+</h3></div></div>
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200"><div class="space-y-1"><p class="text-xs font-bold text-slate-400">Total Layanan</p><h3 class="text-lg font-bold text-slate-800">2.500+</h3></div></div>
+                        <div class="bg-white p-6 rounded-3xl border border-slate-200"><div class="space-y-1"><p class="text-xs font-bold text-slate-400">Customer Aktif</p><h3 class="text-lg font-bold text-slate-800">25.847+</h3></div></div>
+                    </div>
+                </div>
+
+                <div id="tab-products" class="tab-panel space-y-6 hidden">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200">
+                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+                            <h3 class="text-sm font-bold text-slate-800">Daftar Produk</h3>
+                            <div class="relative w-full sm:w-64">
+                                <span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-slate-400 text-xs"><i class="fa-solid fa-magnifying-glass"></i></span>
+                                <input type="text" id="product-search-input" oninput="handleSearch()" class="w-full pl-9 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Cari produk...">
+                            </div>
+                        </div>
+                        <div id="category-buttons-container" class="flex overflow-x-auto gap-2.5 mb-6 pb-2 no-scrollbar whitespace-nowrap scroll-smooth"></div>
+                        <div id="products-grid-container" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
+                    </div>
+                </div>
+
+                <div id="tab-checkout" class="tab-panel space-y-6 hidden">
+                    <div class="bg-white p-6 md:p-8 rounded-3xl border border-slate-200 max-w-xl mx-auto shadow-sm">
+                        <div class="flex items-center gap-3 mb-6">
+                            <button onclick="switchTab('tab-products')" class="text-slate-500 hover:text-slate-800"><i class="fa-solid fa-arrow-left text-lg"></i></button>
+                            <h3 class="text-sm font-bold text-slate-800">Formulir Pemesanan Produk</h3>
+                        </div>
+                        <div class="bg-blue-50 border border-blue-150 rounded-2xl p-4 mb-6">
+                            <p class="text-[10px] font-bold text-[#2196F3] uppercase tracking-widest">Produk yang Dipilih</p>
+                            <h4 id="checkout-product-name" class="text-sm font-extrabold text-slate-800 mt-1">-</h4>
+                            <p id="checkout-product-price" class="text-xs text-[#2196F3] font-semibold mt-0.5">-</p>
+                        </div>
+                        <form onsubmit="handleCheckout(event)" class="space-y-4">
+                            <div><label class="text-[10px] font-bold text-slate-500 uppercase tracking-wider ml-1">Nama Lengkap <span class="text-red-500">*</span></label><input type="text" id="order-fullname" class="form-input text-slate-800 bg-slate-50 border-slate-200" placeholder="Masukkan nama lengkap Anda" required style="color: #1e293b;"></div>
+                            <div><label class="text-[10px] font-bold text-slate-500 uppercase tracking-wider ml-1">Email <span class="text-red-500">*</span></label><input type="email" id="order-email" class="form-input text-slate-800 bg-slate-50 border-slate-200" placeholder="Masukkan alamat email Anda" required style="color: #1e293b;"></div>
+                            <div><label class="text-[10px] font-bold text-slate-500 uppercase tracking-wider ml-1">Nomor Handphone (WhatsApp) <span class="text-red-500">*</span></label><input type="text" id="order-phone" class="form-input text-slate-800 bg-slate-50 border-slate-200" placeholder="Contoh: 08123456789" required style="color: #1e293b;"></div>
+                            <div>
+                                <label class="text-[10px] font-bold text-slate-500 uppercase tracking-wider ml-1">Metode Pembayaran <span class="text-red-500">*</span></label>
+                                <select id="order-payment" class="form-input text-slate-800 bg-slate-50 border-slate-200" required style="color: #1e293b;">
+                                    <option value="" disabled selected>Pilih Metode Pembayaran</option>
+                                    <option value="QRIS">QRIS </option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-emerald-500/15 mt-6 flex items-center justify-center gap-2">Checkout Sekarang</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="tab-orders" class="tab-panel space-y-6 hidden">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200">
+                        <h3 class="text-sm font-bold text-slate-800 mb-6">Riwayat Transaksi</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse min-w-[600px]">
+                                <thead><tr class="border-b border-slate-200 text-xs font-bold text-slate-400"><th class="py-4 px-6">ID Transaksi</th><th class="py-4 px-6">Nama Produk</th><th class="py-4 px-6">Harga</th><th class="py-4 px-6">Status</th><th class="py-4 px-6">Tanggal Pemesanan</th></tr></thead>
+                                <tbody id="orders-tbody" class="text-xs font-medium text-slate-700"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-affiliate-detail" class="tab-panel space-y-6 hidden">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200">
+                        <h3 class="text-sm font-bold text-slate-800 mb-4">Layanan</h3>
+                        <p id="user-affiliate-share-desc" class="text-xs text-slate-500 leading-relaxed mb-4">Bagikan link website kepada teman dan sosial media Anda agar lebih banyak orang mengetahui layanan design, digital, dan branding profesional kami.</p>
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-150 flex items-center justify-between">
+                            <span id="affiliate-link-text" class="text-[10px] font-bold text-slate-600 overflow-hidden text-ellipsis whitespace-nowrap mr-4">https://www.jasadesignindonesia.my.id/</span>
+                            <button onclick="copyAffiliateLink()" class="bg-[#2196F3] hover:bg-blue-600 text-white font-bold text-xs px-4 py-2 rounded-lg shrink-0 transition-all">Bagikan Link</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        </div>  <!-- MODAL DETAIL PROFILE -->
+    <div id="modal-my-profile" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-[100] p-6 backdrop-blur-sm">
+        <div class="bg-white text-slate-800 p-8 rounded-3xl max-w-sm w-full border border-slate-100 shadow-2xl relative">
+            <button onclick="closeMyProfileModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-600"><i class="fa-solid fa-xmark text-lg"></i></button>
+            <div class="text-center mb-6">
+                <div class="relative w-20 h-20 mx-auto mb-3 shrink-0 aspect-square"><img src="https://files.catbox.moe/8vd5tj.png" class="w-full h-full rounded-full object-cover aspect-square border-4 border-blue-100" alt="Avatar"><span class="absolute bottom-1 right-1 flex h-4 w-4"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 ring-2 ring-white"></span><span class="relative inline-flex rounded-full h-4 w-4 bg-green-500 ring-2 ring-white"></span></span></div>
+                <h3 class="font-extrabold text-lg text-slate-800" id="profile-modal-name">User</h3>
+                <span class="inline-block bg-blue-100 text-[#2196F3] text-[10px] font-bold px-3 py-1 rounded-full mt-1">Akun Anda Telah Aktif</span>
+            </div>
+            <div class="space-y-4 border-t border-slate-100 pt-4 text-xs font-semibold text-slate-600">
+                <div><span class="text-[10px] font-bold text-slate-400 uppercase">Email</span><p class="text-slate-800 mt-0.5" id="profile-modal-email">user@email.com</p></div>
+                <div><span class="text-[10px] font-bold text-slate-400 uppercase">No WhatsApp</span><p class="text-slate-800 mt-0.5" id="profile-modal-wa">08123456789</p></div>
+            </div>
+            <button onclick="closeMyProfileModal()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl mt-6 transition-all text-xs">Tutup</button>
+        </div>
+    </div>
+
+    <script>
+        // DATA KATEGORI
+        const categories = [
+            { id: 'all', name: 'Semua', comingSoon: false },
+            { id: 'pulsa', name: 'PULSA', comingSoon: true },
+            { id: 'data', name: 'PAKET DATA INTERNET', comingSoon: true },
+            { id: 'game', name: 'TOP UP GAME', comingSoon: false },
+            { id: 'e-wallet', name: 'TOP UP E-WALLET', comingSoon: false },
+            { id: 'pln', name: 'TOKEN PLN', comingSoon: false },
+            { id: 'design', name: 'JASA DESIGN LOGO', comingSoon: false },
+            { id: 'premium', name: 'APLIKASI PREMIUM', comingSoon: false },
+            { id: 'jpm', name: 'JPM', comingSoon: true },
+            { id: 'nokos', name: 'NOMOR KOSONG (NOKOS)', comingSoon: false },
+            { id: 'panel', name: 'PANEL BOT', comingSoon: false },
+            { id: 'sc-bot', name: 'SCRIPT BOT', comingSoon: false },
+            { id: 'sc-website', name: 'SCRIPT WEBSITE', comingSoon: false },
+            { id: 'exambro', name: 'EXAMBRO (UJIAN ANTI CONTEK)', comingSoon: false },
+            { id: 'lutbotz', name: 'APLIKASI SADAP LUTBOTZ', comingSoon: false },
+            { id: 'xeternal', name: 'APLIKASI XETERNAL', comingSoon: false },
+            { id: 'mantax', name: 'APLIKASI SADAP + BUG MANTAX', comingSoon: true },
+            { id: 'nexsus', name: 'APLIKASI SADAP NEXSUS', comingSoon: false },
+            { id: 'sync', name: 'APLIKASI SADAP SYNC', comingSoon: false },
+            { id: 'nevoxrat', name: 'APLIKASI SADAP XEVOXRAT', comingSoon: false },
+            { id: 'hosting', name: 'HOSTING WEBSITE', comingSoon: false },
+            { id: 'vps', name: 'VPS', comingSoon: false },
+            { id: 'darkverse', name: 'APLIKASI BUG DARKVERSE', comingSoon: false },
+            { id: 'tr4shvloid', name: 'APLIKASI BUG TR4SHVLOID X RAT', comingSoon: false },
+            { id: 'justin', name: 'APLIKASI BUG JUSTINN', comingSoon: false },
+            { id: 'rdvsp', name: 'APLIKASI BUG RDVSP X RAT', comingSoon: false },
+            { id: 'xworm-xx', name: 'APLIKASI BUG XWORM-XX', comingSoon: false },
+            { id: 'orca', name: 'APLIKASI BUG ORCA MALIGNANT', comingSoon: false },
+            { id: 'yakuza', name: 'APLIKASI BUG YAKUZA SILENCE', comingSoon: false },
+            { id: 'vintage', name: 'APLIKASI BUG VINTAGE STARS', comingSoon: false },
+            { id: 'zalindraa', name: 'APLIKASI BUG ZALINDRAA', comingSoon: false },
+        ];
+
+        const productsList = [
+{ id: 1, name: "Light Yagami", category: "design", price: "10000" },
+{ id: 2, name: "Mukuro Hoshimiya", category: "design", price: "15000" },
+{ id: 3, name: "Hutao Genshin Impact", category: "design", price: "18000" },
+{ id: 4, name: "Sakamoto Days V1 dan V2", category: "design", price: "20000" },
+{ id: 5, name: "Roronoa Zoro", category: "design", price: "25000" },
+{ id: 6, name: "Cid Kagenou Chibi", category: "design", price: "28000" },
+{ id: 7, name: "Seiha Shiunji", category: "design", price: "30000" },
+{ id: 8, name: "Devil-Jin", category: "design", price: "35000" },
+{ id: 9, name: "JB Ultraman", category: "design", price: "38000" },
+{ id: 10, name: "RedBoy", category: "design", price: "40000" },
+{ id: 11, name: "Eren Yaeger", category: "design", price: "8000" },
+{ id: 12, name: "Chibi Girl Cute", category: "design", price: "45000" },
+{ id: 13, name: "Anime White Boys", category: "design", price: "48000" },
+{ id: 14, name: "Anime Genshin Raiden", category: "design", price: "50000" },
+{ id: 15, name: "Anime Store Hoshino AI", category: "design", price: "55000" },
+{ id: 16, name: "Anime Nakano Nino", category: "design", price: "58000" },
+{ id: 17, name: "Anime Mahiru Shiina", category: "design", price: "60000" },
+{ id: 18, name: "Anime Nakano Yotsuba", category: "design", price: "68000" },
+{ id: 19, name: "Anime Furina Genshin Impact", category: "design", price: "65000" },
+{ id: 20, name: "Anime Gojo Satoru", category: "design", price: "70000" },
+{ id: 21, name: "Shiroko", category: "design", price: "75000" },
+{ id: 22, name: "Anime Patelet", category: "design", price: "78000" },
+{ id: 23, name: "Anime Rimuru Tempest", category: "design", price: "80000" },
+{ id: 24, name: "Anime Light Yagami Death Note", category: "design", price: "85000" },
+{ id: 25, name: "Anime Roshidere Russia Christmast", category: "design", price: "88000" },
+{ id: 26, name: "Naruto", category: "design", price: "90000" },
+{ id: 27, name: "Anime Yatogami Tohka", category: "design", price: "95000" },
+{ id: 28, name: "Anime Random Gg Anti Becek", category: "design", price: "98000" },
+{ id: 29, name: "Anime Itsuka Shido", category: "design", price: "120000" },
+{ id: 30, name: "Anime Anya", category: "design", price: "125000" },
+{ id: 31, name: "Anime Takamiya Mio", category: "design", price: "128000" },
+{ id: 32, name: "Anime Elaina", category: "design", price: "130000" },
+{ id: 33, name: "Anime Nakano Nino Premium", category: "design", price: "135000" },
+{ id: 34, name: "Mahiru Shiina Premium", category: "design", price: "138000" },
+{ id: 35, name: "Anime Enomoto Takane", category: "design", price: "140000" },
+{ id: 36, name: "Nekomata Okayu Vtuber", category: "design", price: "145000" },
+{ id: 37, name: "Anime Vtuber Ookami Mio", category: "design", price: "148000" },
+{ id: 38, name: "Anime Hoshino Ai", category: "design", price: "150000" },
+{ id: 39, name: "Panel 1GB", category: "Panel Bot", price: "4000" }, 
+  { id: 39, name: "Panel Bot 2GB", category: "panel", price: "5000" }, 
+  { id: 40, name: "Panel Bot 3GB", category: "panel", price: "6000" }, 
+  { id: 41, name: "Panel Bot 4GB", category: "panel", price: "7000" }, 
+  { id: 42, name: "Panel Bot 5GB", category: "panel", price: "8000" }, 
+  { id: 43, name: "Panel Bot 6GB", category: "panel", price: "9000" }, 
+  { id: 44, name: "Panel Bot 7GB", category: "panel", price: "10000" }, 
+  { id: 45, name: "Panel Bot 8GB", category: "panel", price: "11.000" }, 
+  { id: 46, name: "Panel Bot 9GB", category: "panel", price: "13000" }, 
+  { id: 47, name: "Panel Bot Unlimited", category: "panel", price: "16000" }, 
+  { id: 48, name: "Public 1GB", category: "panel", price: "2000" }, 
+  { id: 49, name: "Public 2GB", category: "panel", price: "4000" }, 
+  { id: 50, name: "Public 3GB", category: "panel", price: "5000" }, 
+  { id: 51, name: "Public 4GB", category: "panel", price: "6000" }, 
+  { id: 52, name: "Public 5GB", category: "panel", price: "7000" }, 
+  { id: 53, name: "Public 6GB", category: "panel", price: "8000" }, 
+  { id: 54, name: "Public 7GB", category: "panel", price: "9000" }, 
+  { id: 55, name: "Public 8GB", category: "panel", price: "10000" }, 
+  { id: 56, name: "Public 9GB", category: "panel", price: "12000" }, 
+  { id: 57, name: "Public Unlimited", category: "panel", price: "15000" }, 
+  { id: 58, name: "Admin Panel", category: "panel", price: "75000" }, 
+  { id: 59, name: "Reseller Panel", category: "panel", price: "60000" }, 
+  { id: 60, name: "Reseller Panel Public", category: "panel", price: "40000" }, 
+{ id: 61, name: "New bot telegram auto order dan user bot", category: "sc-bot", price: "20000", tag: "Bot Telegram" },
+{ id: 62, name: "Sc Auto order telegram", category: "sc-bot", price: "20000", tag: "Bot Telegram" },
+{ id: 63, name: "Sc buy nokos", category: "sc-bot", price: "20000", tag: "Bot Telegram" },
+{ id: 64, name: "Sc buy panel", category: "sc-bot", price: "15000", tag: "Bot Telegram" },
+{ id: 65, name: "Buy VPS", category: "sc-bot", price: "20000", tag: "Bot Telegram" },
+{ id: 66, name: "Sc auto order all", category: "sc-bot", price: "28000", tag: "Bot" },
+{ id: 67, name: "Sc userbot new", category: "sc-bot", price: "20000", tag: "Bot" },
+{ id: 68, name: "Sc order nokos v2 yang biasa di pake orang-orang", category: "sc-bot", price: "50000", tag: "Bot" },
+{ id: 69, name: "Sc_yang gw pakai", category: "sc-bot", price: "25000", tag: "Bot" },
+{ id: 70, name: "Sc cpanel 4 server", category: "sc-bot", price: "5000", tag: "Bot" },
+{ id: 71, name: "Sc selfbot MD V4", category: "sc-bot", price: "20000", tag: "Bot" },
+{ id: 72, name: "Sc yang kupakai sekarang", category: "sc-bot", price: "65000", tag: "Bot" },
+{ id: 73, name: "Sc store whatsapp", category: "sc-bot", price: "20000", tag: "Bot" },
+{ id: 74, name: "Sc yang kupakai sekarang", category: "sc-bot", price: "55000", tag: "Bot" },
+{ id: 75, name: "Sc simple store X Push kontak dan Jpm", category: "sc-bot", price: "20000", tag: "Bot" },
+{ id: 76, name: "Sc bug justin v27", category: "sc-bot", price: "25000", tag: "Bot" },
+{ id: 78, name: "Sc website portofolio", category: "sc-website", price: "50000", tag: "website" },
+{ id: 79, name: "5 Diamonds Free Fire", category: "game", price: "920", tag: "Free Fire" },
+{ id: 80, name: "10 Diamonds Free Fire", category: "game", price: "1840", tag: "Free Fire" },
+{ id: 81, name: "20 Diamonds Free Fire", category: "game", price: "3680", tag: "Free Fire" },
+{ id: 82, name: "50 Diamonds Free Fire", category: "game", price: "7360", tag: "Free Fire" },
+{ id: 83, name: "70 Diamonds Free Fire", category: "game", price: "9200", tag: "Free Fire" },
+{ id: 84, name: "100 Diamonds Free Fire", category: "game", price: "16000", tag: "Free Fire" },
+{ id: 85, name: "140 Diamonds Free Fire", category: "game", price: "18400", tag: "Free Fire" },
+{ id: 86, name: "150 Diamonds Free Fire", category: "game", price: "22000", tag: "Free Fire" },
+{ id: 87, name: "210 Diamonds Free Fire", category: "game", price: "30000", tag: "Free Fire" },
+{ id: 88, name: "280 Diamonds Free Fire", category: "game", price: "40000", tag: "Free Fire" },
+{ id: 89, name: "355 Diamonds Free Fire", category: "game", price: "50000", tag: "Free Fire" },
+{ id: 90, name: "425 Diamonds Free Fire", category: "game", price: "60000", tag: "Free Fire" },
+{ id: 91, name: "495 Diamonds Free Fire", category: "game", price: "70000", tag: "Free Fire" },
+{ id: 92, name: "500 Diamonds Free Fire", category: "game", price: "71000", tag: "Free Fire" },
+{ id: 93, name: "720 Diamonds Free Fire", category: "game", price: "100000", tag: "Free Fire" },
+{ id: 94, name: "860 Diamonds Free Fire", category: "game", price: "120000", tag: "Free Fire" },
+{ id: 95, name: "1000 Diamonds Free Fire", category: "game", price: "128800", tag: "Free Fire" },
+{ id: 96, name: "1075 Diamonds Free Fire", category: "game", price: "151000", tag: "Free Fire" },
+{ id: 97, name: "1440 Diamonds Free Fire", category: "game", price: "199000", tag: "Free Fire" },
+{ id: 98, name: "1450 Diamonds Free Fire", category: "game", price: "200000", tag: "Free Fire" },
+{ id: 99, name: "2160 Diamonds Free Fire", category: "game", price: "298000", tag: "Free Fire" },
+{ id: 100, name: "2180 Diamonds Free Fire", category: "game", price: "300000", tag: "Free Fire" },
+{ id: 101, name: "7290 Diamonds Free Fire", category: "game", price: "920000", tag: "Free Fire" },
+{ id: 102, name: "36500 Diamonds Free Fire", category: "game", price: "5000000", tag: "Free Fire" },
+{ id: 103, name: "73100 Diamonds Free Fire", category: "game", price: "10000000", tag: "Free Fire" },
+{ id: 104, name: "Member Mingguan Free Fire", category: "game", price: "27700", tag: "Free Fire Membership" },
+{ id: 105, name: "Member Bulanan Free Fire", category: "game", price: "85000", tag: "Free Fire Membership" },
+{ id: 106, name: "BP card Free Fire", category: "game", price: "45000", tag: "Free Fire Membership" },
+{ id: 107, name: "5 Diamonds Free Fire Max", category: "game", price: "920", tag: "Free Fire Max" },
+{ id: 108, name: "10 Diamonds Free Fire Max", category: "game", price: "1840", tag: "Free Fire Max" },
+{ id: 109, name: "20 Diamonds Free Fire Max", category: "game", price: "3680", tag: "Free Fire Max" },
+{ id: 110, name: "50 Diamonds Free Fire Max", category: "game", price: "7360", tag: "Free Fire Max" },
+{ id: 111, name: "70 Diamonds Free Fire Max", category: "game", price: "9200", tag: "Free Fire Max" },
+{ id: 112, name: "100 Diamonds Free Fire Max", category: "game", price: "16000", tag: "Free Fire Max" },
+{ id: 113, name: "140 Diamonds Free Fire Max", category: "game", price: "18400", tag: "Free Fire Max" },
+{ id: 114, name: "150 Diamonds Free Fire Max", category: "game", price: "22000", tag: "Free Fire Max" },
+{ id: 115, name: "210 Diamonds Free Fire Max", category: "game", price: "30000", tag: "Free Fire Max" },
+{ id: 116, name: "280 Diamonds Free Fire Max", category: "game", price: "40000", tag: "Free Fire Max" },
+{ id: 117, name: "355 Diamonds Free Fire Max", category: "game", price: "50000", tag: "Free Fire Max" },
+{ id: 118, name: "425 Diamonds Free Fire Max", category: "game", price: "60000", tag: "Free Fire Max" },
+{ id: 119, name: "495 Diamonds Free Fire Max", category: "game", price: "70000", tag: "Free Fire Max" },
+{ id: 120, name: "500 Diamonds Free Fire Max", category: "game", price: "71000", tag: "Free Fire Max" },
+{ id: 121, name: "720 Diamonds Free Fire Max", category: "game", price: "100000", tag: "Free Fire Max" },
+{ id: 122, name: "860 Diamonds Free Fire Max", category: "game", price: "120000", tag: "Free Fire Max" },
+{ id: 123, name: "1000 Diamonds Free Fire Max", category: "game", price: "128800", tag: "Free Fire Max" },
+{ id: 124, name: "1075 Diamonds Free Fire Max", category: "game", price: "151000", tag: "Free Fire Max" },
+{ id: 125, name: "1440 Diamonds Free Fire Max", category: "game", price: "199000", tag: "Free Fire Max" },
+{ id: 126, name: "1450 Diamonds Free Fire Max", category: "game", price: "200000", tag: "Free Fire Max" },
+{ id: 127, name: "2160 Diamonds Free Fire Max", category: "game", price: "298000", tag: "Free Fire Max" },
+{ id: 128, name: "2180 Diamonds Free Fire Max", category: "game", price: "300000", tag: "Free Fire Max" },
+{ id: 129, name: "7290 Diamonds Free Fire Max", category: "game", price: "920000", tag: "Free Fire Max" },
+{ id: 130, name: "36500 Diamonds Free Fire Max", category: "game", price: "5000000", tag: "Free Fire Max" },
+{ id: 131, name: "73100 Diamonds Free Fire Max", category: "game", price: "10000000", tag: "Free Fire Max" },
+{ id: 132, name: "Member Bulanan Free Fire Max", category: "game", price: "85000", tag: "Free Fire Max Membership" },
+{ id: 133, name: "BP card Free Fire Max", category: "game", price: "45000", tag: "Free Fire Max Membership" },
+{ id: 134, name: "DANA 1.000", category: "e-wallet", price: "2538" },
+{ id: 135, name: "DANA 2.000", category: "e-wallet", price: "3538" },
+{ id: 136, name: "DANA 3.000", category: "e-wallet", price: "4538" },
+{ id: 137, name: "DANA 4.000", category: "e-wallet", price: "5538" },
+{ id: 138, name: "DANA 5.000", category: "e-wallet", price: "6538" },
+{ id: 139, name: "DANA 10.000", category: "e-wallet", price: "11538" },
+{ id: 140, name: "DANA 15.000", category: "e-wallet", price: "16538" },
+{ id: 141, name: "DANA 20.000", category: "e-wallet", price: "21538" },
+{ id: 142, name: "DANA 25.000", category: "e-wallet", price: "26538" },
+{ id: 143, name: "DANA 30.000", category: "e-wallet", price: "31538" },
+{ id: 144, name: "DANA 35.000", category: "e-wallet", price: "36538" },
+{ id: 145, name: "DANA 40.000", category: "e-wallet", price: "41538" },
+{ id: 146, name: "DANA 45.000", category: "e-wallet", price: "46538" },
+{ id: 147, name: "DANA 50.000", category: "e-wallet", price: "51538" },
+{ id: 148, name: "DANA 55.000", category: "e-wallet", price: "56538" },
+{ id: 149, name: "DANA 60.000", category: "e-wallet", price: "61538" },
+{ id: 150, name: "DANA 65.000", category: "e-wallet", price: "66538" },
+{ id: 151, name: "DANA 70.000", category: "e-wallet", price: "71538" },
+{ id: 152, name: "DANA 75.000", category: "e-wallet", price: "76538" },
+{ id: 153, name: "DANA 80.000", category: "e-wallet", price: "81538" },
+{ id: 154, name: "DANA 85.000", category: "e-wallet", price: "86538" },
+{ id: 155, name: "DANA 90.000", category: "e-wallet", price: "91538" },
+{ id: 156, name: "DANA 95.000", category: "e-wallet", price: "96538" },
+{ id: 157, name: "DANA 100.000", category: "e-wallet", price: "101538" },
+{ id: 158, name: "DANA 125.000", category: "e-wallet", price: "126538" },
+{ id: 159, name: "DANA 150.000", category: "e-wallet", price: "151538" },
+{ id: 160, name: "DANA 200.000", category: "e-wallet", price: "201538" },
+{ id: 161, name: "GOPAY Customer 1.000", category: "e-wallet", price: "3550" },
+{ id: 162, name: "GOPAY Customer 2.000", category: "e-wallet", price: "4350" },
+{ id: 163, name: "GOPAY Customer 3.000", category: "e-wallet", price: "5350" },
+{ id: 164, name: "GOPAY Customer 4.000", category: "e-wallet", price: "5750" },
+{ id: 165, name: "GOPAY Customer 5.000", category: "e-wallet", price: "7350" },
+{ id: 166, name: "GOPAY Customer 6.000", category: "e-wallet", price: "8350" },
+{ id: 167, name: "GOPAY Customer 8.000", category: "e-wallet", price: "10350" },
+{ id: 168, name: "GOPAY Customer 9.000", category: "e-wallet", price: "10750" },
+{ id: 169, name: "GOPAY Customer 10.000", category: "e-wallet", price: "11800" },
+{ id: 170, name: "GOPAY Customer 15.000", category: "e-wallet", price: "16800" },
+{ id: 171, name: "GOPAY Customer 20.000", category: "e-wallet", price: "21800" },
+{ id: 172, name: "GOPAY Customer 25.000", category: "e-wallet", price: "26800" },
+{ id: 173, name: "GOPAY Customer 30.000", category: "e-wallet", price: "31300" },
+{ id: 174, name: "GOPAY Customer 35.000", category: "e-wallet", price: "36300" },
+{ id: 175, name: "GOPAY Customer 40.000", category: "e-wallet", price: "41800" },
+{ id: 176, name: "GOPAY Customer 45.000", category: "e-wallet", price: "47050" },
+{ id: 177, name: "GOPAY Customer 50.000", category: "e-wallet", price: "52050" },
+{ id: 178, name: "GOPAY Customer 55.000", category: "e-wallet", price: "56550" },
+{ id: 179, name: "GOPAY Customer 60.000", category: "e-wallet", price: "61550" },
+{ id: 180, name: "GOPAY Customer 65.000", category: "e-wallet", price: "67050" },
+{ id: 181, name: "GOPAY Customer 70.000", category: "e-wallet", price: "71550" },
+{ id: 182, name: "GOPAY Customer 75.000", category: "e-wallet", price: "76550" },
+{ id: 183, name: "GOPAY Customer 80.000", category: "e-wallet", price: "81550" },
+{ id: 184, name: "GOPAY Customer 85.000", category: "e-wallet", price: "86550" },
+{ id: 185, name: "GOPAY Customer 90.000", category: "e-wallet", price: "91550" },
+{ id: 186, name: "GOPAY Customer 95.000", category: "e-wallet", price: "96550" },
+{ id: 187, name: "GOPAY Customer 100.000", category: "e-wallet", price: "102050" },
+{ id: 188, name: "GOPAY Customer 125.000", category: "e-wallet", price: "126839" },
+{ id: 189, name: "GOPAY Customer 150.000", category: "e-wallet", price: "152300" },
+{ id: 190, name: "GOPAY Customer 200.000", category: "e-wallet", price: "201800" },
+{ id: 191, name: "Shopee Pay 6.000", category: "e-wallet", price: "7000" },
+{ id: 192, name: "Shopee Pay 7.000", category: "e-wallet", price: "8000" },
+{ id: 193, name: "Shopee Pay 8.000", category: "e-wallet", price: "9000" },
+{ id: 194, name: "Shopee Pay 9.000", category: "e-wallet", price: "10000" },
+{ id: 195, name: "Shopee Pay 10.000", category: "e-wallet", price: "11500" },
+{ id: 196, name: "Shopee Pay 15.000", category: "e-wallet", price: "16000" },
+{ id: 197, name: "Shopee Pay 20.000", category: "e-wallet", price: "21000" },
+{ id: 198, name: "Shopee Pay 25.000", category: "e-wallet", price: "25500" },
+{ id: 199, name: "Shopee Pay 30.000", category: "e-wallet", price: "31000" },
+{ id: 200, name: "Shopee Pay 35.000", category: "e-wallet", price: "35500" },
+{ id: 201, name: "Shopee Pay 40.000", category: "e-wallet", price: "40500" },
+{ id: 202, name: "Shopee Pay 45.000", category: "e-wallet", price: "45500" },
+{ id: 203, name: "Shopee Pay 50.000", category: "e-wallet", price: "51000" },
+{ id: 204, name: "Shopee Pay 55.000", category: "e-wallet", price: "55500" },
+{ id: 205, name: "Shopee Pay 60.000", category: "e-wallet", price: "61000" },
+{ id: 206, name: "Shopee Pay 65.000", category: "e-wallet", price: "66000" },
+{ id: 207, name: "Shopee Pay 70.000", category: "e-wallet", price: "70500" },
+{ id: 208, name: "Shopee Pay 75.000", category: "e-wallet", price: "75500" },
+{ id: 209, name: "Shopee Pay 80.000", category: "e-wallet", price: "80500" },
+{ id: 210, name: "Shopee Pay 85.000", category: "e-wallet", price: "86000" },
+{ id: 211, name: "Shopee Pay 90.000", category: "e-wallet", price: "90500" },
+{ id: 212, name: "Shopee Pay 95.000", category: "e-wallet", price: "95500" },
+{ id: 213, name: "Shopee Pay 100.000", category: "e-wallet", price: "101000" },
+{ id: 214, name: "Shopee Pay 125.000", category: "e-wallet", price: "126000" },
+{ id: 215, name: "Shopee Pay 150.000", category: "e-wallet", price: "151000" },
+{ id: 216, name: "Shopee Pay 200.000", category: "e-wallet", price: "201000" },
+{ id: 217, name: "OVO 10.000", category: "e-wallet", price: "11250" },
+{ id: 218, name: "OVO 15.000", category: "e-wallet", price: "16250" },
+{ id: 219, name: "OVO 20.000", category: "e-wallet", price: "20750" },
+{ id: 220, name: "OVO 25.000", category: "e-wallet", price: "26250" },
+{ id: 221, name: "OVO 30.000", category: "e-wallet", price: "30750" },
+{ id: 222, name: "OVO 35.000", category: "e-wallet", price: "36250" },
+{ id: 223, name: "OVO 40.000", category: "e-wallet", price: "40750" },
+{ id: 224, name: "OVO 45.000", category: "e-wallet", price: "45750" },
+{ id: 225, name: "OVO 50.000", category: "e-wallet", price: "50750" },
+{ id: 226, name: "OVO 55.000", category: "e-wallet", price: "55750" },
+{ id: 227, name: "OVO 60.000", category: "e-wallet", price: "61250" },
+{ id: 228, name: "OVO 65.000", category: "e-wallet", price: "66250" },
+{ id: 229, name: "OVO 70.000", category: "e-wallet", price: "70750" },
+{ id: 230, name: "OVO 75.000", category: "e-wallet", price: "75750" },
+{ id: 231, name: "OVO 80.000", category: "e-wallet", price: "80750" },
+{ id: 232, name: "OVO 85.000", category: "e-wallet", price: "86250" },
+{ id: 233, name: "OVO 90.000", category: "e-wallet", price: "90750" },
+{ id: 234, name: "OVO 95.000", category: "e-wallet", price: "96250" },
+{ id: 235, name: "OVO 100.000", category: "e-wallet", price: "100750" },
+{ id: 236, name: "OVO 125.000", category: "e-wallet", price: "126250" },
+{ id: 237, name: "OVO 150.000", category: "e-wallet", price: "151250" },
+{ id: 238, name: "OVO 200.000", category: "e-wallet", price: "201250" },
+{ id: 239, name: "Token PLN 20.000", category: "pln", price: "19750" },
+{ id: 240, name: "Token PLN 50.000", category: "pln", price: "49750" },
+{ id: 241, name: "Token PLN 100.000", category: "pln", price: "99750" },
+{ id: 242, name: "Token PLN 200.000", category: "pln", price: "199750" },
+{ id: 243, name: "Token PLN 500.000", category: "pln", price: "499750" },
+{ id: 244, name: "Token PLN 1.000.000", category: "pln", price: "1000000" },
+{ id: 245, name: "Token PLN 5.000.000", category: "pln", price: "5000000" },
+{ id: 246, name: "Token PLN 10.000.000", category: "pln", price: "10000000" },
+{ id: 247, name: "Youtube Premium Famplan 1 Bulan", category: "premium", price: "5000" },
+{ id: 248, name: "Youtube Premium Indplan 1 Bulan NEW", category: "premium", price: "10000" },
+{ id: 249, name: "Youtube Premium 2 Bulan", category: "premium", price: "10000" },
+{ id: 250, name: "Youtube Premium 3 Bulan", category: "premium", price: "20000" },
+{ id: 251, name: "Youtube Premium 6 Bulan", category: "premium", price: "27000" },
+{ id: 252, name: "Youtube Premium 1 Tahun", category: "premium", price: "28000" },
+{ id: 253, name: "Youtube Premium 2 Tahun", category: "premium", price: "34000" },
+{ id: 254, name: "Netflix Premium 1 Hari Privat HD4K", category: "premium", price: "8000" },
+{ id: 255, name: "Netflix Premium 7 Hari Privat HD4K", category: "premium", price: "15000" },
+{ id: 256, name: "Netflix Premium 1 Bulan 1p2u HD4K", category: "premium", price: "18000" },
+{ id: 257, name: "Netflix Premium 1 Bulan 1p1u HD4K", category: "premium", price: "25000" },
+{ id: 258, name: "Netflix Premium 1 Bulan Semi Privat HD4K", category: "premium", price: "45000" },
+{ id: 259, name: "Netflix Premium 2 Bulan Semi Privat HD4K", category: "premium", price: "90000" },
+{ id: 260, name: "Netflix Premium 3 Bulan Semi Privat HD4K", category: "premium", price: "150000" },
+{ id: 261, name: "Remini Premium 1 Tahun WEB (Android)", category: "premium", price: "28000" },
+{ id: 262, name: "Remini Premium 1 Tahun Apk (Ios)", category: "premium", price: "39000" },
+{ id: 263, name: "Prime Video Anti Limit 2 Bulan", category: "premium", price: "18000" },
+{ id: 264, name: "Prime Video Privat Anti Limit 1 Bulan", category: "premium", price: "18000" },
+{ id: 265, name: "Viu Premium 1 Tahun", category: "premium", price: "5000" },
+{ id: 266, name: "Viu Premium Lifetime (Selamanya)", category: "premium", price: "20000" },
+{ id: 267, name: "Telegram Premium Centang Biru ☑️", category: "premium", price: "77000" },
+{ id: 268, name: "Cek Nomor Getcontact", category: "premium", price: "1000" },
+{ id: 269, name: "GetContact PREMIUM 1 BULAN", category: "premium", price: "10000" },
+{ id: 270, name: "SPOTIFY 1 BULAN NOGAR", category: "premium", price: "15000" },
+{ id: 271, name: "SPOTIFY 3 BULAN NOGAR", category: "premium", price: "16500" },
+{ id: 272, name: "SPOTIFY 1 BULAN", category: "premium", price: "20000" },
+{ id: 273, name: "SPOTIFY 2 BULAN", category: "premium", price: "23000" },
+{ id: 274, name: "SPOTIFY 3 BULAN", category: "premium", price: "27000" },
+{ id: 275, name: "SPOTIFY 4 BULAN", category: "premium", price: "45000" },
+{ id: 276, name: "SPOTIFY 5 BULAN", category: "premium", price: "47000" },
+{ id: 277, name: "TIKTOK MUSIC PREM 1 BULAN", category: "premium", price: "15200" },
+{ id: 278, name: "Vidio Premium 1 Tahun Only TV", category: "premium", price: "7000" },
+{ id: 279, name: "Vidio Premium 1 Tahun Nogar", category: "premium", price: "28500" },
+{ id: 280, name: "Alight Motion Premium 1 Tahun Privat ANDROID", category: "premium", price: "3500" },
+{ id: 281, name: "Alight Motion Premium 1 Tahun Privat IOS", category: "premium", price: "4000" },
+{ id: 282, name: "DISNEY PREM 1 BULAN PRIVAT", category: "premium", price: "22000" },
+{ id: 283, name: "Canva Premium 1 Bulan", category: "premium", price: "1000" },
+{ id: 284, name: "Canva Premium Selamanya", category: "premium", price: "15000" },
+{ id: 285, name: "BSTATION PREMIUM 1 BULAN", category: "premium", price: "8000" },
+{ id: 286, name: "BSTATION PREMIUM 1 TAHUN", category: "premium", price: "30000" },
+{ id: 287, name: "Capcut Premium 7 Hari", category: "premium", price: "2000" },
+{ id: 288, name: "Capcut Premium 1 Bulan Sharing", category: "premium", price: "2500" },
+{ id: 289, name: "Capcut Premium 1 Bulan Nogar", category: "premium", price: "4000" },
+{ id: 290, name: "Capcut Premium 1 Bulan Garansi", category: "premium", price: "7000" },
+{ id: 291, name: "Capcut Premium 2 Bulan Garansi", category: "premium", price: "23000" },
+{ id: 292, name: "Capcut Premium 6 Bulan Garansi", category: "premium", price: "40000" },
+{ id: 293, name: "Iqiyi Premium 1 Bulan", category: "premium", price: "13000" },
+{ id: 294, name: "Lightroom Premium 1 Tahun", category: "premium", price: "20000" },
+{ id: 295, name: "RCTI+ Premium 1 Bulan", category: "premium", price: "30000" },
+{ id: 296, name: "Vision+ Premium 2 Bulan", category: "premium", price: "30000" },
+{ id: 297, name: "Inshot Premium Android Selamanya", category: "premium", price: "20000" },
+{ id: 298, name: "Zoom Premium 3 Bulan", category: "premium", price: "18000" },
+{ id: 299, name: "ChatGPT-4o Premium 1 Bulan", category: "premium", price: "16000" },
+{ id: 300, name: "ChatGPT-4o Premium 1 Tahun NOGAR", category: "premium", price: "25000" },
+{ id: 301, name: "ChatGPT-4o Premium 2 Bulan Privat", category: "premium", price: "30000" },
+{ id: 302, name: "WeTV Premium 1 Bulan", category: "premium", price: "20000" },
+{ id: 303, name: "Fizzo Premium 1 Bulan", category: "premium", price: "13000" },
+{ id: 304, name: "Fizzo Premium 3 Bulan", category: "premium", price: "17000" },
+{ id: 305, name: "Wattpad Premium 1 Bulan", category: "premium", price: "13000" },
+{ id: 306, name: "Wattpad Premium 6 Bulan", category: "premium", price: "20000" },
+{ id: 307, name: "Wibuku Premium 1 Bulan SHARING", category: "premium", price: "10000" },
+{ id: 308, name: "Wibuku Premium 6 Bulan SHARING", category: "premium", price: "20000" },
+{ id: 309, name: "Wibuku Premium 1 Bulan PRIVAT", category: "premium", price: "30000" },
+{ id: 310, name: "iFake Chat Premium Selamanya", category: "premium", price: "15000" },
+{ id: 311, name: "Mathway Premium 1 Tahun", category: "premium", price: "20000" },
+{ id: 312, name: "Wink Premium 7 Hari", category: "premium", price: "13000" },
+{ id: 313, name: "Wink Premium 1 Bulan", category: "premium", price: "17000" },
+{ id: 314, name: "Wink Premium 2 Bulan", category: "premium", price: "26000" },
+{ id: 315, name: "Wink Premium 3 Bulan", category: "premium", price: "38000" },
+{ id: 316, name: "Loklok Premium 3 Bulan", category: "premium", price: "25000" },
+{ id: 317, name: "Google Drive 1TB Lifetime", category: "premium", price: "47000" },
+{ id: 318, name: "Gemini Ai 15 Bulan + Google Drive 2 TB", category: "premium", price: "35000" },
+{ id: 319, name: "Meitu Premium 1 Bulan", category: "premium", price: "23000" },
+{ id: 320, name: "Grok ai 35 Day", category: "premium", price: "25000" },
+{ id: 321, name: "Melolo Premium 1 Bulan", category: "premium", price: "17000" },
+{ id: 322, name: "Leonardo Ai Privat 1 Bulan", category: "premium", price: "10000" },
+{ id: 323, name: "Indonesia (Indosat)", category: "nokos", price: "7282" },
+{ id: 324, name: "Indonesia (Three)", category: "nokos", price: "7282" },
+{ id: 325, name: "Indonesia (Telkomsel)", category: "nokos", price: "7282" },
+{ id: 326, name: "Indonesia (ByU)", category: "nokos", price: "7282" },
+{ id: 327, name: "Indonesia (Axis)", category: "nokos", price: "7282" },
+{ id: 328, name: "Indonesia (Smartfren)", category: "nokos", price: "7282" },
+{ id: 329, name: "EXAMBROWSER iOS", category: "exambro", price: "800000" },
+{ id: 330, name: "PAKET APLIKASI BUNDLING MAX", category: "exambro", price: "2500000" },
+{ id: 331, name: "RDEV SKL PREMIUM (Surat Keterangan Lulus)", category: "exambro", price: "500000" },
+{ id: 332, name: "EXAMBROWSER V11 - ANDROID", category: "exambro", price: "850000" },
+{ id: 333, name: "EXAMBROWSER V8 - WINDOWS", category: "exambro", price: "600000" },
+{ id: 334, name: "PAKET HEMAT EXAMBROWSER | ANDROID, WINDOWS, MACOS", category: "exambro", price: "1500000" },
+{ id: 335, name: "EXAMBROWSER V8 - macOS", category: "exambro", price: "600000" },
+{ id: 336, name: "Full Source Code Website Dinas, Instansi, Sekolah, Yayasan", category: "sc-website", price: "650000" },
+{ id: 337, name: "3 Diamonds Mobile Legends", category: "game", price: "999" },
+{ id: 338, name: "5 Diamonds Mobile Legends", category: "game", price: "1425" },
+{ id: 339, name: "10 Diamonds (9 + 1 Bonus) Mobile Legends", category: "game", price: "2869" },
+{ id: 340, name: "12 Diamonds (11 + 1 Bonus) Mobile Legends", category: "game", price: "3325" },
+{ id: 341, name: "14 Diamonds (13 + 1 Bonus) Mobile Legends", category: "game", price: "3858" },
+{ id: 342, name: "18 Diamonds (17 + 1 Bonus) Mobile Legends", category: "game", price: "4823" },
+{ id: 343, name: "19 Diamonds (17 + 2 Bonus) Mobile Legends", category: "game", price: "5225" },
+{ id: 344, name: "28 Diamonds (25 + 3 Bonus) Mobile Legends", category: "game", price: "7600" },
+{ id: 345, name: "36 Diamonds (33 + 3 Bonus) Mobile Legends", category: "game", price: "9646" },
+{ id: 346, name: "44 Diamonds (40 + 4 Bonus) Mobile Legends", category: "game", price: "11400" },
+{ id: 347, name: "46 Diamonds (42 + 4 Bonus) Mobile Legends", category: "game", price: "12516" },
+{ id: 348, name: "54 Diamonds (50 + 4 Bonus) Mobile Legends", category: "game", price: "14740" },
+{ id: 349, name: "71 Diamonds (64 + 7 Bonus) Mobile Legends", category: "game", price: "18654" },
+{ id: 350, name: "74 Diamonds (67 + 7 Bonus) Mobile Legends", category: "game", price: "19292" },
+{ id: 351, name: "85 Diamonds (77 + 8 Bonus) Mobile Legends", category: "game", price: "21850" },
+{ id: 352, name: "88 Diamonds (80 + 8 Bonus) Mobile Legends", category: "game", price: "23150" },
+{ id: 353, name: "110 Diamonds (100 + 10 Bonus) Mobile Legends", category: "game", price: "28938" },
+{ id: 354, name: "113 Diamonds (102 + 11 Bonus) Mobile Legends", category: "game", price: "29657" },
+{ id: 355, name: "128 Diamonds (117 + 11 Bonus) Mobile Legends", category: "game", price: "33762" },
+{ id: 356, name: "148 Diamonds (134 + 14 Bonus) Mobile Legends", category: "game", price: "38584" },
+{ id: 357, name: "170 Diamonds (154 + 16 Bonus) Mobile Legends", category: "game", price: "43700" },
+{ id: 358, name: "176 Diamonds (160 + 16 Bonus) Mobile Legends", category: "game", price: "46300" },
+{ id: 359, name: "184 Diamonds (167 + 17 Bonus) Mobile Legends", category: "game", price: "48230" },
+{ id: 360, name: "222 Diamonds (200 + 22 Bonus) Mobile Legends", category: "game", price: "57876" },
+{ id: 361, name: "240 Diamonds (217 + 23 Bonus) Mobile Legends", category: "game", price: "61750" },
+{ id: 362, name: "258 Diamonds (233 + 25 Bonus) Mobile Legends", category: "game", price: "67522" },
+{ id: 363, name: "277 Diamonds (250 + 27 Bonus) Mobile Legends", category: "game", price: "72344" },
+{ id: 364, name: "284 Diamonds (257 + 27 Bonus) Mobile Legends", category: "game", price: "73535" },
+{ id: 365, name: "296 Diamonds (256 + 40 Bonus) Mobile Legends", category: "game", price: "76000" },
+{ id: 366, name: "301 Diamonds (261 + 40 Bonus) Mobile Legends", category: "game", price: "77796" },
+{ id: 367, name: "305 Diamonds (276 + 29 Bonus) Mobile Legends", category: "game", price: "80601" },
+{ id: 368, name: "333 Diamonds (302 + 31 Bonus) Mobile Legends", category: "game", price: "87778" },
+{ id: 369, name: "346 Diamonds (314 + 32 Bonus) Mobile Legends", category: "game", price: "90308" },
+{ id: 370, name: "370 Diamonds (333 + 37 Bonus) Mobile Legends", category: "game", price: "96469" },
+{ id: 371, name: "384 Diamonds (346 + 38 Bonus) Mobile Legends", category: "game", price: "100318" },
+{ id: 372, name: "408 Diamonds (367 + 41 Bonus) Mobile Legends", category: "game", price: "104500" },
+{ id: 373, name: "424 Diamonds (383 + 41 Bonus) Mobile Legends", category: "game", price: "109964" },
+{ id: 374, name: "452 Diamonds (407 + 45 Bonus) Mobile Legends", category: "game", price: "116499" },
+{ id: 375, name: "518 Diamonds (467 + 51 Bonus) Mobile Legends", category: "game", price: "133957" },
+{ id: 376, name: "568 Diamonds (503 + 65 Bonus) Mobile Legends", category: "game", price: "142500" },
+{ id: 377, name: "601 Diamonds (533 + 68 Bonus) Mobile Legends", category: "game", price: "152330" },
+{ id: 378, name: "642 Diamonds (570 + 72 Bonus) Mobile Legends", category: "game", price: "162534" },
+{ id: 379, name: "716 Diamonds (637 + 79 Bonus) Mobile Legends", category: "game", price: "181825" },
+{ id: 380, name: "758 Diamonds (675 + 83 Bonus) Mobile Legends", category: "game", price: "193337" },
+{ id: 381, name: "790 Diamonds (703 + 87 Bonus) Mobile Legends", category: "game", price: "201117" },
+{ id: 382, name: "845 Diamonds (753 + 92 Bonus) Mobile Legends", category: "game", price: "215586" },
+{ id: 383, name: "875 Diamonds (774 + 101 Bonus) Mobile Legends", category: "game", price: "218500" },
+{ id: 384, name: "938 Diamonds (836 + 102 Bonus) Mobile Legends", category: "game", price: "239701" },
+{ id: 385, name: "966 Diamonds (836 + 130 Bonus) Mobile Legends", category: "game", price: "241149" },
+{ id: 386, name: "1045 Diamonds (928 + 117 Bonus) Mobile Legends", category: "game", price: "263566" },
+{ id: 387, name: "1136 Diamonds (1006 + 130 Bonus) Mobile Legends", category: "game", price: "286483" },
+{ id: 388, name: "1159 Diamonds (1028 + 131 Bonus) Mobile Legends", category: "game", price: "292741" },
+{ id: 389, name: "1443 Diamonds (1277 + 166 Bonus) Mobile Legends", category: "game", price: "362800" },
+{ id: 390, name: "1506 Diamonds (1339 + 167 Bonus) Mobile Legends", category: "game", price: "382943" },
+{ id: 391, name: "1704 Diamonds (1509 + 195 Bonus) Mobile Legends", category: "game", price: "429725" },
+{ id: 392, name: "2010 Diamonds (1708 + 302 Bonus) Mobile Legends", category: "game", price: "475000" },
+{ id: 393, name: "2232 Diamonds (1908 + 324 Bonus) Mobile Legends", category: "game", price: "551575" },
+{ id: 394, name: "2380 Diamonds (2041 + 339 Bonus) Mobile Legends", category: "game", price: "573759" },
+{ id: 395, name: "2578 Diamonds (2211 + 367 Bonus) Mobile Legends", category: "game", price: "620541" },
+{ id: 396, name: "2625 Diamonds (2253 + 372 Bonus) Mobile Legends", category: "game", price: "633456" },
+{ id: 397, name: "3453 Diamonds (2985 + 468 Bonus) Mobile Legends", category: "game", price: "840100" },
+{ id: 398, name: "3738 Diamonds (3247 + 491 Bonus) Mobile Legends", category: "game", price: "918118" },
+{ id: 399, name: "4020 Diamonds (3416 + 604 Bonus) Mobile Legends", category: "game", price: "954599" },
+{ id: 400, name: "4588 Diamonds (3919 + 669 Bonus) Mobile Legends", category: "game", price: "1097841" },
+{ id: 401, name: "4830 Diamonds (4003 + 827 Bonus) Mobile Legends", category: "game", price: "1140000" },
+{ id: 402, name: "5398 Diamonds (4506 + 892 Bonus) Mobile Legends", category: "game", price: "1288656" },
+{ id: 403, name: "6030 Diamonds (5124 + 906 Bonus) Mobile Legends", category: "game", price: "1431899" },
+{ id: 404, name: "6840 Diamonds (5711 + 1129 Bonus) Mobile Legends", category: "game", price: "1622714" },
+{ id: 405, name: "8040 Diamonds (6832 + 1208 Bonus) Mobile Legends", category: "game", price: "1909198" },
+{ id: 406, name: "9660 Diamonds (8006 + 1654 Bonus) Mobile Legends", category: "game", price: "2290829" },
+{ id: 407, name: "10050 Diamonds (8540 + 1510 Bonus) Mobile Legends", category: "game", price: "2386498" },
+{ id: 408, name: "14490 Diamonds (12009 + 2481 Bonus) Mobile Legends", category: "game", price: "3436243" },
+{ id: 409, name: "16080 Diamonds (13664 + 2416 Bonus) Mobile Legends", category: "game", price: "3818397" },
+{ id: 410, name: "18090 Diamonds (15372 + 2718 Bonus) Mobile Legends", category: "game", price: "4295696" },
+{ id: 411, name: "19320 Diamonds (16012 + 3308 Bonus) Mobile Legends", category: "game", price: "4581658" },
+{ id: 412, name: "20100 Diamonds (17080 + 3020 Bonus) Mobile Legends", category: "game", price: "4772996" },
+{ id: 413, name: "21330 Diamonds (17720 + 3610 Bonus) Mobile Legends", category: "game", price: "5058957" },
+{ id: 414, name: "23340 Diamonds (19428 + 3912 Bonus) Mobile Legends", category: "game", price: "5536257" },
+{ id: 415, name: "24150 Diamonds (20015 + 4135 Bonus) Mobile Legends", category: "game", price: "5727072" },
+{ id: 416, name: "26160 Diamonds (21723 + 4437 Bonus) Mobile Legends", category: "game", price: "6204372" },
+{ id: 417, name: "28170 Diamonds (23431 + 4739 Bonus) Mobile Legends", category: "game", price: "6681671" },
+{ id: 418, name: "Lutbotz Paket Premium Permanen", category: "lutbotz", price: "60000" },
+{ id: 419, name: "Lutbotz Paket VVIP 1 Bulan", category: "lutbotz", price: "80000" },
+{ id: 420, name: "Lutbotz Paket VVIP 3 Bulan", category: "lutbotz", price: "180000" },
+{ id: 421, name: "Lutbotz Paket VVIP 6 Bulan", category: "lutbotz", price: "400000" },
+{ id: 422, name: "Lutbotz Paket BOS 1 Bulan", category: "lutbotz", price: "128000" },
+{ id: 423, name: "Lutbotz Paket BOS 3 Bulan", category: "lutbotz", price: "380000" },
+{ id: 424, name: "Lutbotz Paket BOS 6 Bulan", category: "lutbotz", price: "700000" },
+{ id: 425, name: "Lutbotz Paket Developer Permanen", category: "lutbotz", price: "8000000" },
+{ id: 426, name: "Xeternal Paket 1 Minggu", category: "xeternal", price: "30000" },
+{ id: 427, name: "Xeternal Paket 1 Bulan", category: "xeternal", price: "40000" },
+{ id: 428, name: "Xeternal Paket Full Update", category: "xeternal", price: "60000" },
+{ id: 429, name: "Xeternal Paket Reseller", category: "xeternal", price: "90000" },
+{ id: 430, name: "Xeternal Paket Admin", category: "xeternal", price: "108000" },
+{ id: 431, name: "Nexsus Paket 3 Hari", category: "nexsus", price: "30000" },
+{ id: 432, name: "Nexsus Paket 7 Hari", category: "nexsus", price: "40000" },
+{ id: 433, name: "Nexsus Paket Permanen Full Update", category: "nexsus", price: "60000" },
+{ id: 434, name: "Sync Paket 3 Hari", category: "sync", price: "30000" },
+{ id: 435, name: "Sync Paket 7 Hari", category: "sync", price: "40000" },
+{ id: 436, name: "Sync Paket 15 Hari", category: "sync", price: "60000" },
+{ id: 437, name: "Sync Paket 30 Hari", category: "sync", price: "70000" },
+{ id: 438, name: "Sync Paket Permanen", category: "sync", price: "80000" },
+{ id: 439, name: "Xevoxrat Paket 7 Hari", category: "nevoxrat", price: "35000" },
+{ id: 440, name: "Xevoxrat Paket 30 Hari", category: "nevoxrat", price: "45000" },
+{ id: 441, name: "Xevoxrat Paket Permanen", category: "nevoxrat", price: "55000" },
+{ id: 442, name: "Script Bot WA - PushKontak 1.0", category: "sc-bot", price: "10000" },
+{ id: 443, name: "Script Bot WA - Jaga Grup 1.0", category: "sc-bot", price: "15000" },
+{ id: 444, name: "Script Bot WA Multi Device 1.1", category: "sc-bot", price: "25000" },
+{ id: 445, name: "Script Bot WA Multi Device 2.0", category: "sc-bot", price: "28000" },
+{ id: 446, name: "Script Bot WA Store 1.0", category: "sc-bot", price: "18000" },
+{ id: 447, name: "Script Bot WA Cpanel 1.0", category: "sc-bot", price: "17000" },
+{ id: 448, name: "Script Web Store Gateway Tripay 2.0", category: "sc-website", price: "180000" },
+{ id: 449, name: "Script Web Store Gateway Midtrans 2.0", category: "sc-website", price: "180000" },
+{ id: 450, name: "Script Web Jualan V1", category: "sc-website", price: "5000" },
+{ id: 451, name: "Script Web Jualan V2", category: "sc-website", price: "8000" },
+{ id: 452, name: "Script Web Jualan V3", category: "sc-website", price: "10000" },
+{ id: 453, name: "Script Web Jualan V4", category: "sc-website", price: "15000" },
+{ id: 454, name: "Script Web Note (Pengelola Catatan)", category: "sc-website", price: "14000" },
+{ id: 455, name: "Script Web Create Panel Bot Otomatis", category: "sc-website", price: "58000" },
+{ id: 456, name: "Script Create Subdomain Otomatis", category: "sc-website", price: "18000" },
+{ id: 457, name: "Hosting Website Murah", category: "hosting", price: "18000" },
+{ id: 458, name: "Hosting Website Bisnis", category: "hosting", price: "38000" },
+{ id: 459, name: "VPS PAKET 1", category: "vps", price: "158000" },
+{ id: 460, name: "VPS PAKET 2", category: "vps", price: "305000" },
+{ id: 461, name: "VPS PAKET 3", category: "vps", price: "450000" },
+        ];
+
+        function getUsers() { return JSON.parse(localStorage.getItem('salman_users') || '[]'); }
+        function saveUser(user) { const users = getUsers(); users.push(user); localStorage.setItem('salman_users', JSON.stringify(users)); }
+        function getOrders() { return JSON.parse(localStorage.getItem('salman_orders') || '[]'); }
+        function saveOrder(order) { const orders = getOrders(); orders.unshift(order); localStorage.setItem('salman_orders', JSON.stringify(orders)); }
+
+        let activeCategory = 'all';
+        let searchQuery = '';
+        let loggedInUser = null;
+
+        function renderCategoryButtons() {
+            const container = document.getElementById('category-buttons-container');
+            if(!container) return;
+            container.innerHTML = categories.map(cat => {
+                const isActive = cat.id === activeCategory;
+                const isComingSoon = cat.comingSoon;
+                if(isComingSoon) return `<button class="px-4 py-2 text-xs font-bold rounded-full border border-amber-500/30 bg-[#1d1b26]/90 text-amber-400 shrink-0 whitespace-nowrap"><i class="fa-solid fa-hourglass-start"></i> ${cat.name} Soon</button>`;
+                return `<button onclick="filterByCategory('${cat.id}')" class="px-4 py-2 text-xs font-bold rounded-full border transition-all shrink-0 whitespace-nowrap ${isActive ? 'bg-[#2196F3] text-white border-transparent' : 'bg-slate-50 text-slate-600 border-slate-200'}">${cat.name}</button>`;
+            }).join('');
+        }
+
+        function filterByCategory(catId) { activeCategory = catId; renderCategoryButtons(); applyFilters(); }
+        function handleSearch() { const input = document.getElementById('product-search-input'); searchQuery = input ? input.value.toLowerCase() : ''; applyFilters(); }
+        
+        function applyFilters() {
+            let filtered = productsList.filter(p => activeCategory === 'all' || p.category === activeCategory);
+            if(searchQuery) filtered = filtered.filter(p => p.name.toLowerCase().includes(searchQuery));
+            const container = document.getElementById('products-grid-container');
+            if(!container) return;
+            if(filtered.length === 0) { container.innerHTML = '<div class="col-span-full text-center p-10">Produk tidak ditemukan</div>'; return; }
+            container.innerHTML = filtered.map(p => `
+                <div class="bg-white rounded-2xl border border-slate-200 p-5 text-center">
+                    <h4 class="text-sm font-extrabold text-slate-800">${p.name}</h4>
+                    <div class="h-px bg-slate-100 my-2"></div>
+                    <span class="block text-xs bg-slate-100 text-slate-500 px-2.5 py-1 rounded-md font-bold">Harga: Rp ${parseInt(p.price).toLocaleString('id-ID')}</span>
+                    <button onclick="openOrderForm('${p.name}', 'Rp ${parseInt(p.price).toLocaleString('id-ID')}')" class="w-full bg-[#2196F3] text-white font-bold text-xs py-2.5 rounded-xl mt-4 hover:bg-blue-600">Beli</button>
+                </div>
+            `).join('');
+        }
+
+        function renderOrdersTable() {
+            const container = document.getElementById('orders-tbody');
+            if(!container) return;
+            const orders = getOrders();
+            const myOrders = orders.filter(o => o.userEmail === (loggedInUser ? loggedInUser.email : ''));
+            if(myOrders.length === 0) { container.innerHTML = '<tr><td colspan="5" class="text-center p-10">Belum ada pesanan</td></tr>'; return; }
+            container.innerHTML = myOrders.map(o => `<tr class="border-b"><td class="py-4 px-6 font-bold text-[#2196F3]">${o.id}</td><td class="py-4 px-6">${o.productName}</td><td class="py-4 px-6">${o.price}</td><td class="py-4 px-6"><span class="bg-amber-100 text-amber-700 px-2 py-1 rounded-full text-[10px] font-bold">${o.status}</span></td><td class="py-4 px-6">${o.date}</td></tr>`).join('');
+        }
+
+        function openOrderForm(prodName, price) {
+            document.getElementById('checkout-product-name').innerText = prodName;
+            document.getElementById('checkout-product-price').innerText = price;
+            if(loggedInUser) {
+                document.getElementById('order-fullname').value = loggedInUser.name;
+                document.getElementById('order-email').value = loggedInUser.email;
+                document.getElementById('order-phone').value = loggedInUser.wa || '';
+            }
+            switchTab('tab-checkout');
+        }
+
+// ==================== PAKASIR PAYMENT GATEWAY (URL REDIRECT - QRIS ONLY) ====================
+// Berdasarkan dokumentasi: https://pakasir.com/p/docs
+
+const PAKASIR_CONFIG = {
+    slug: 'payment-pembayaran',  // Ganti dengan slug proyek Anda
+    baseUrl: 'https://app.pakasir.com/pay'
+};
+
+let currentOrderData = null;
+
+// Fungsi untuk membuat URL pembayaran PakaSIR
+function getPakasirPaymentUrl(orderData) {
+    const { slug } = PAKASIR_CONFIG;
+    const amount = parseInt(orderData.amount);
+    const orderId = orderData.id.replace('#', '');
+    
+    // Buat URL sesuai dokumentasi PakaSIR
+    // https://app.pakasir.com/pay/{slug}/{amount}?order_id={order_id}&qris_only=1
+    let paymentUrl = `${PAKASIR_CONFIG.baseUrl}/${slug}/${amount}?order_id=${orderId}&qris_only=1`;
+    
+    // Tambahkan redirect URL (opsional)
+    const redirectUrl = window.location.origin + '/?payment_success=true';
+    paymentUrl += `&redirect=${encodeURIComponent(redirectUrl)}`;
+    
+    return paymentUrl;
+}
+
+// Handle checkout - Redirect ke halaman pembayaran PakaSIR
+async function handleCheckoutWithPayment(e) {
+    e.preventDefault();
+    
+    const prodName = document.getElementById('checkout-product-name').innerText;
+    const fullname = document.getElementById('order-fullname').value;
+    const email = document.getElementById('order-email').value;
+    const phone = document.getElementById('order-phone').value;
+    const payment = document.getElementById('order-payment').value;
+    const priceText = document.getElementById('checkout-product-price').innerText;
+    const amount = parseInt(priceText.replace(/[^0-9]/g, '')) || 0;
+    
+    if (!fullname || !email || !phone || !payment) {
+        Swal.fire({ icon: 'warning', title: 'Data Tidak Lengkap', text: 'Isi semua kolom!' });
+        return;
+    }
+    
+    if (payment !== 'QRIS') {
+        Swal.fire({ icon: 'info', title: 'Hanya QRIS', text: 'Pembayaran hanya menerima QRIS.' });
+        return;
+    }
+    
+    const orderId = '#ORD-' + Math.floor(10000 + Math.random() * 90000);
+    const today = new Date();
+    const formattedDate = today.toLocaleDateString('id-ID');
+    
+    // Simpan order ke localStorage dengan status Pending
+    const newOrder = {
+        id: orderId,
+        productName: prodName,
+        price: priceText,
+        date: formattedDate,
+        userEmail: email,
+        userName: fullname,
+        userPhone: phone,
+        paymentMethod: 'QRIS',
+        status: 'Pending'
+    };
+    saveOrder(newOrder);
+    
+    // Simpan data untuk pengecekan nanti
+    currentOrderData = {
+        id: orderId,
+        amount: amount,
+        orderIdClean: orderId.replace('#', '')
+    };
+    
+    // Buat URL pembayaran
+    const paymentUrl = getPakasirPaymentUrl({
+        id: orderId,
+        amount: amount
+    });
+    
+    console.log('Redirect ke:', paymentUrl);
+    
+    // Informasi ke user sebelum redirect
+    Swal.fire({
+        icon: 'info',
+        title: 'Mengarahkan ke Pembayaran...',
+        text: 'Anda akan diarahkan ke halaman pembayaran. Silahkan Scan QR Code untuk menyelesaikan pembayaran.',
+        confirmButtonText: 'Lanjutkan',
+        showCancelButton: true,
+        cancelButtonText: 'Batal'
+    }).then((result) => {
+        if (result.isConfirmed) {
+            // Redirect ke halaman pembayaran PakaSIR
+            window.location.href = paymentUrl;
+        }
+    });
+}
+
+// Fungsi untuk mengecek status transaksi (opsional, dipanggil saat kembali dari redirect)
+async function checkTransactionStatus(orderId) {
+    const cleanOrderId = orderId.replace('#', '');
+    const amount = currentOrderData?.amount;
+    
+    if (!cleanOrderId || !amount) return null;
+    
+    try {
+        // Gunakan API transaction detail PakaSIR
+        const apiUrl = `https://app.pakasir.com/api/transactiondetail?project=${PAKASIR_CONFIG.slug}&amount=${amount}&order_id=${cleanOrderId}&api_key=${PAKASIR_CONFIG.apiKey}`;
+        
+        const response = await fetch(apiUrl);
+        const result = await response.json();
+        
+        if (result.transaction && result.transaction.status === 'completed') {
+            // Update status order
+            updateOrderStatus(orderId, 'Selesai');
+            renderOrdersTable();
+            return { success: true, status: 'completed' };
+        }
+        return { success: false, status: 'pending' };
+    } catch (error) {
+        console.error('Error cek status:', error);
+        return null;
+    }
+}
+
+// Update status order di localStorage
+function updateOrderStatus(orderId, newStatus) {
+    const orders = JSON.parse(localStorage.getItem('salman_orders') || '[]');
+    const idx = orders.findIndex(o => o.id === orderId);
+    if (idx !== -1) {
+        orders[idx].status = newStatus;
+        localStorage.setItem('salman_orders', JSON.stringify(orders));
+    }
+}
+
+// Cek parameter URL saat halaman dimuat (untuk konfirmasi pembayaran)
+function checkPaymentCallback() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const paymentSuccess = urlParams.get('payment_success');
+    const orderId = localStorage.getItem('last_order_id');
+    
+    if (paymentSuccess === 'true' && orderId) {
+        Swal.fire({
+            icon: 'success',
+            title: 'Pembayaran Berhasil!',
+            text: 'Terima kasih telah melakukan pembayaran. Pesanan Anda akan segera diproses.',
+            confirmButtonColor: '#2196F3'
+        }).then(() => {
+            // Hapus parameter dari URL
+            window.history.replaceState({}, document.title, window.location.pathname);
+            // Refresh tabel order
+            if (typeof renderOrdersTable === 'function') renderOrdersTable();
+            // Arahkan ke halaman order
+            if (typeof switchTab === 'function') switchTab('tab-orders');
+        });
+        localStorage.removeItem('last_order_id');
+    }
+}
+
+// Override handleCheckout
+window.handleCheckout = handleCheckoutWithPayment;
+window.checkTransactionStatus = checkTransactionStatus;
+
+// Tambahkan penyimpanan order id terakhir sebelum redirect
+const originalSaveOrder = saveOrder;
+window.saveOrder = function(order) {
+    originalSaveOrder(order);
+    localStorage.setItem('last_order_id', order.id);
+};
+
+// Inisialisasi
+document.addEventListener('DOMContentLoaded', function() {
+    checkPaymentCallback();
+});
+
+console.log('✅ PakaSIR Payment Gateway (URL Redirect - QRIS Only) - SIAP!');
+
+          // ==================== FUNGSI LAIN ====================
+        function togglePasswordVisibility(fieldId, btn) { const f = document.getElementById(fieldId); const i = btn.querySelector('i'); if(f.type === 'password') { f.type = 'text'; i.className = 'fa-solid fa-eye'; } else { f.type = 'password'; i.className = 'fa-solid fa-eye-slash'; } }
+        function copyAffiliateLink() { const t = document.getElementById('affiliate-link-text').innerText; navigator.clipboard.writeText(t); Swal.fire({ title: 'Berhasil!', text: 'Link disalin', icon: 'success', timer: 1500 }); }
+        function toggleProfileDropdown(e) { e.stopPropagation(); document.getElementById('profile-dropdown-user').classList.toggle('hidden'); }
+        window.addEventListener('click', () => { const d = document.getElementById('profile-dropdown-user'); if(d && !d.classList.contains('hidden')) d.classList.add('hidden'); });
+        function openMyProfileModal() { document.getElementById('profile-modal-name').innerText = loggedInUser.name; document.getElementById('profile-modal-email').innerText = loggedInUser.email; document.getElementById('profile-modal-wa').innerText = loggedInUser.wa || '-'; document.getElementById('modal-my-profile').classList.remove('hidden'); }
+        function closeMyProfileModal() { document.getElementById('modal-my-profile').classList.add('hidden'); }
+        function showPage(pageId) { ['landing','login','register','home'].forEach(p => document.getElementById('page-'+p).classList.add('hidden')); document.getElementById('page-'+pageId).classList.remove('hidden'); document.getElementById('landing-nav').classList.toggle('hidden', pageId === 'home'); if(pageId === 'landing') animateCounters(); }
+        function toggleSidebar() { document.getElementById('sidebar').classList.toggle('-translate-x-full'); }
+        function switchTab(tabId) { document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden')); document.getElementById(tabId).classList.remove('hidden'); document.querySelectorAll('.tab-btn').forEach(b => b.className = 'tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-50 transition-all'); const active = document.getElementById('btn-'+tabId); if(active) active.className = 'tab-btn w-full flex items-center gap-4 px-4 py-3 rounded-xl text-xs font-semibold bg-[#2196F3] text-white shadow-md'; if(window.innerWidth < 768) document.getElementById('sidebar').classList.add('-translate-x-full'); }
+        function handleRegister(e) { e.preventDefault(); const email = document.getElementById('reg-email').value; const name = document.getElementById('reg-name').value; const wa = document.getElementById('reg-wa').value; const pass = document.getElementById('reg-pass').value; const confirm = document.getElementById('reg-confirm-pass').value; if(pass !== confirm) return Swal.fire({ icon: 'error', title: 'Password tidak cocok' }); const username = email.split('@')[0]; const users = getUsers(); if(users.some(u => u.email === email)) return Swal.fire({ icon: 'error', title: 'Email sudah terdaftar' }); const newUser = { email, wa, name, username, password: pass }; saveUser(newUser); loggedInUser = newUser; document.getElementById('dashboard-user').innerText = name; document.getElementById('dropdown-full-name').innerText = name; document.getElementById('dropdown-email').innerText = email; Swal.fire({ title: 'Berhasil!', text: 'Akun berhasil dibuat', icon: 'success' }).then(() => { renderOrdersTable(); showPage('home'); switchTab('tab-affiliate'); }); }
+        function handleLogin(e) { e.preventDefault(); const input = document.getElementById('login-user').value; const pass = document.getElementById('login-pass').value; const users = getUsers(); const user = users.find(u => (u.username === input || u.email === input) && u.password === pass); if(user) { loggedInUser = user; document.getElementById('dashboard-user').innerText = user.name; document.getElementById('dropdown-full-name').innerText = user.name; document.getElementById('dropdown-email').innerText = user.email; Swal.fire({ title: 'Login Berhasil!', icon: 'success', timer: 1500, showConfirmButton: false }).then(() => { renderOrdersTable(); showPage('home'); switchTab('tab-affiliate'); }); } else { Swal.fire({ icon: 'error', title: 'Gagal', text: 'Username/email atau password salah' }); } }
+        function logout() { Swal.fire({ title: 'Keluar?', text: 'Apakah Anda yakin?', icon: 'warning', showCancelButton: true }).then(res => { if(res.isConfirmed) { loggedInUser = null; showPage('landing'); } }); }
+        function animateCounters() { document.querySelectorAll('.counter').forEach(c => { const target = +c.getAttribute('data-target'); let count = 0; const update = () => { const inc = target/40; if(count < target) { count += inc; c.innerText = Math.floor(count).toLocaleString('id-ID'); requestAnimationFrame(() => setTimeout(update, 20)); } else { c.innerText = target.toLocaleString('id-ID'); } }; update(); }); }
+        const testimonials = [{ name: "Budi", text: "Hasil desain sangat profesional" }, { name: "Siti", text: "Pelayanan ramah dan responsif" }, { name: "Dewi", text: "Sangat puas dengan hasilnya" }, { name: "Fajar", text: "Tim profesional, hasil luar biasa" }];
+        function initTestimonials() { const box = document.getElementById('marquee-box'); if(box) { const html = testimonials.map(t => `<div class="testimonial-card"><p class="text-slate-400 text-[10px] mb-4 italic">"${t.text}"</p><span class="text-[10px] font-bold text-slate-300">${t.name}</span></div>`).join(''); box.innerHTML = html + html; } }
+        window.onload = () => { renderCategoryButtons(); renderProducts(productsList); initTestimonials(); animateCounters(); };
+        function renderProducts(products) { const container = document.getElementById('products-grid-container'); if(container) { container.innerHTML = products.map(p => `<div class="bg-white rounded-2xl border border-slate-200 p-5 text-center"><h4 class="text-sm font-extrabold text-slate-800">${p.name}</h4><div class="h-px bg-slate-100 my-2"></div><span class="block text-xs bg-slate-100 text-slate-500 px-2.5 py-1 rounded-md font-bold">Harga: Rp ${parseInt(p.price).toLocaleString('id-ID')}</span><button onclick="openOrderForm('${p.name}', 'Rp ${parseInt(p.price).toLocaleString('id-ID')}')" class="w-full bg-[#2196F3] text-white font-bold text-xs py-2.5 rounded-xl mt-4 hover:bg-blue-600">Beli</button></div>`).join(''); } }
+</script
+</body>
+</html>
